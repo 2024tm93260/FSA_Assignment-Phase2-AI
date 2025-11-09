@@ -1,0 +1,13 @@
+{
+  "name": "school-equipment-lending-portal-root",
+  "private": true,
+  "scripts": {
+    "install-all": "(cd server && npm install) && (cd client && npm install)",
+    "dev:server": "cd server && node index.js",
+    "dev:client": "cd client && npm run dev",
+    "dev:all": "concurrently \"npm:dev:server\" \"npm:dev:client\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
